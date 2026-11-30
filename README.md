@@ -1,4 +1,7 @@
 # 💻 Exercícios em Python
+Maura Pimentel Nunes da Rosa.
+Exercícios propostos na aula de Linguagem de Programação Aplicada.
+Professores: Renan Portela Jorge e Osmar Tenorio Pereira Dias Junior.
 
 Este repositório reúne os códigos desenvolvidos durante as aulas de Python, contendo exercícios práticos e implementações
 voltadas para lógica de programação e estruturação de dados.
